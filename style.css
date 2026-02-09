@@ -2,11 +2,17 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-size: 16px;
+}
+
+button {
+    background-color: #FFF;
 }
 
 .header-container {
     display: flex;
-    gap: 1000px;
+    justify-content: space-between;
+    gap: 300px;
     margin-left: 11px;
     margin-top: 23px;
     
@@ -14,7 +20,7 @@
 
 .uuuuu {
     display: flex;
-    gap: 93px;
+    gap: 53px;
     list-style: none;
     text-decoration: none;
 }
@@ -35,6 +41,8 @@ button {
     margin-top: 234px;
     margin-left: 124px;
     gap: 900px;
+    align-items: center;
+    justify-content: space-between;
 }
 
 
@@ -43,7 +51,9 @@ button {
 }
 
 .heroni-rasmi {
-    margin-top: -123px;
+    margin-top: -40px;
+    margin-left: -1011px;
+    transform: translateY(-100px);
 }
 
 .heroni-iconi {
@@ -95,8 +105,8 @@ button {
 }
 
 .card{
-  background:#f5f5f5;
-  border:2px solid #333;
+  /* background:#f5f5f5; */
+  border:2px solid #FFF;
   border-radius:8px;
   padding:40px 20px;
   transition:0.3s;
@@ -121,6 +131,7 @@ button {
 
 .experience {
     background: black;
+    padding: 60px 80px;
 }
 
 .uuu {
@@ -131,6 +142,7 @@ button {
     text-align: center;
     margin-bottom: 40px;
     font-size: 40px;
+    color: #FFF;
 }
 
 .experience h1 span {
@@ -138,13 +150,17 @@ button {
     font-weight: bold;
 }
 
+.experience p {
+    color: #FFF;
+}
+
 .card {
     /* background: #111; */
     border: 1px solid #333;
     padding: 20px;
+    color: #FFF;
     border-radius: 10px;
     margin-bottom: 20px;
-    transition: 0.3s;
 }
 
 .card-header {
@@ -207,6 +223,7 @@ button {
     display: flex;
     gap: 114px;
     margin-left: 213px;
+    margin-top: 71px;
 }
 
 @media (max-width: 768px) {
@@ -222,29 +239,22 @@ button {
 .my-projects {
     background-color: black;
     color: white;
-    display: flex;
     gap: 132px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding: 44px;
+    
 }
 
 .projects-01 {
     text-align: center;
 }
 
-.my-projects-1 {
-    background-color: black;
-    color: #fff;
+.matn-1  {
     display: flex;
-    margin-top:1px;
-    gap: 132px;
 }
 
-.my-projects-2 {
-    background-color: black;
-    color: #fff;
-    display: flex;
-    margin-top:1px;
-    gap: 132px;
-}
 
 @media (max-width: 768px) {
     .my-projects{
@@ -279,22 +289,33 @@ button {
 }
 
 .uno {
-    width: 300px;
+    max-width: 300px;
     background: white;
-    padding: 10px;
+    padding: 60px 80px;
     border-radius: 15px;
     text-align: center;
     border: 1px solid black;
 }
 
 .ono {
+    max-width: 300px;
     background: black;
     color: white;
     border: 1px solid black;
     border-radius: 15px;
-    padding: 10px;
+    padding: 60px 80px;
     text-align: center;
 }
+
+.nimagap {
+    display: flex;
+    gap: 32px;
+}
+
+.mkdr {
+    background-color: white;
+}
+
 
 @media (max-width: 768px) {
     .my-testionals{
@@ -384,6 +405,7 @@ button {
     }
 }
 
+
 /* footerga keldim */
 
 footer {
@@ -418,6 +440,7 @@ footer {
     font-size: 14px;
 }
 
+
 @media(max-width:768px){
     footer {
         flex-direction: column;
@@ -429,3 +452,5 @@ footer {
         text-align: center;
     }
 }
+
+/* tugadi */
